@@ -43,6 +43,6 @@
 		"qs": "^6.16.1",
 		"ajv": "^6.14.0",
 		"@ai-sdk/provider-utils": "^3.0.28",
-		"cross-spawn": "^7.1.0"
+		"cross-spawn": "^7.1.1"
 	}
 }
